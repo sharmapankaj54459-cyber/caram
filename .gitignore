@@ -1,0 +1,30 @@
+# Android / Gradle
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Keystores (never commit private signing keys)
+*.jks
+*.keystore
+
+# Keep prebuilt release output directory if explicitly placed in releases/
+!releases/
+!releases/.gitkeep
+
+# Node / Temp
+node_modules/
+npm-debug.log*
+*.log
+*.zip

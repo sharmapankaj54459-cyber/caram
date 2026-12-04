@@ -1,0 +1,10 @@
+{
+  "name": "carrom-strike",
+  "version": "1.0.0",
+  "description": "Carrom Strike - Production-grade Carrom Pool style Android game with sub-stepped 2D physics, Smart AI, procedural WebAudio, and Uptodown monetization architecture.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "license": "MIT"
+}
